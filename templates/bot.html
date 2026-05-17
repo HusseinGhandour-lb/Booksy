@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booksy Bot</title>
+    <link rel="stylesheet" href="static/style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h2>Booksy</h2>
+        <div>
+            <a href="{{url_for('index')}}">Home</a>
+            <a href="{{ url_for('bot') }}">Chatbot</a>
+            <a href="{{url_for('book')}}">Books</a>
+        </div>
+    </header>
+
+    <section class="chat-container">
+
+        <!-- Chat Messages -->
+        <div class="chat-box" id="chat-box">
+            <div class="bot-message">
+                👋 Hi! Tell me what kind of books you like.
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Describe your interests...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </section>
+
+    <script src="static/bot.js"></script>
+</body>
+
+</html>

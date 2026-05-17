@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    text-decoration: none;
+}
+
+header {
+    background-color: #F2E5D3;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 10px 200px;
+}
+
+header h2 {
+    color: #E07D45;
+}
+
+header div a {
+    color: #E07D45;
+    font-weight: 400;
+    padding: 0 5px;
+}
+
+.intro {
+    height: 80vh;
+    display: flex;
+    justify-content: space-between;
+    padding: 200px 200px;
+    align-items: center;
+
+}
+
+.title {
+    color: #E07D45;
+}
+
+.title p {
+    font-size: 20px;
+}
+
+.title span {
+    background-color: #E07D45;
+    border-radius: 15px;
+    padding: 10px 20px;
+    font-size: 25px;
+    color: #F2E5D3;
+}
+
+/*
+.img{
+    background-color: #E07D45;
+    border-radius: 20px;
+    height: 300px;
+}*/
+
+img {
+    width: 500px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.about {
+    background-color: #E07D45;
+    color: #F2E5D3;
+    height: 50vh;
+    padding: 70px 200px;
+}
+
+.about span {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.about div p {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+footer {
+    padding: 20px 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F2E5D3;
+    color: #E07D45;
+
+}
+
+footer p {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+footer div a {
+    color: #E07D45;
+    font-weight: 400;
+    padding: 0 5px;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+        /* Adjust this for height */
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/*Bot page css*/
+.chat-container {
+    width: 60%;
+    margin: 50px auto;
+    background: #F2E5D3;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.chat-box {
+    height: 400px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+.bot-message,
+.user-message {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    max-width: 70%;
+}
+
+.bot-message {
+    background-color: #E07D45;
+    color: white;
+}
+
+.user-message {
+    background-color: #639b7c;
+    color: white;
+    margin-left: auto;
+}
+
+.input-area {
+    display: flex;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+}
+
+.books_sec{
+    height: 85vh;
+}
+
+.buttons{
+    align-items: center;
+    text-align: center;
+    padding: 0px 200px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #E07D45;
+    border-radius: 15px;
+    color: white;
+    border: none;
+}
+
+.buttons button {
+    margin: 25px 10px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+#bookList {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* 4 per row */
+    gap: 15px;
+    padding: 10px 200px;
+}
+
+.book {
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+    background-color: #F2E5D3;
+    color: #E07D45;
+}
+

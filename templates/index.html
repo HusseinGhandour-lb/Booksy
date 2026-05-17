@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Booksy Home</title>
+</head>
+
+<body>
+    <header>
+        <h2>Booksy</h2>
+        <div>
+            <a href="{{url_for('index')}}">Home</a>
+            <a href="{{ url_for('bot') }}">Chatbot</a>
+            <a href="{{url_for('book')}}">Books</a>
+        </div>
+    </header>
+
+    <section class="intro">
+        <div class="title">
+            <p>Welcome to Booksy</p>
+            <h1>Where we help you choose a Book</h1>
+            <br>
+            <a href="{{ url_for('bot') }}"><span>Try Booksy-Bot</span></a>
+        </div>
+
+        <div class="img"><img src="static/img.png" alt=""></div>
+    </section>
+
+    
+    <section class="about">
+        <span>Overview</span>
+        <div>
+            <p>Booksy is a personal learning project designed to explore and develop practical skills in AI Engineering, with a focus on transformer models and conversational AI. The platform integrates a chatbot-based recommender system that understands user interests and suggests books through natural, interactive conversations. While the user interface is kept simple, the core goal of this project is to experiment with real-world AI integration, including transfer learning, recommendation systems, and human-like dialogue generation. Booksy represents a hands-on step toward building intelligent applications that combine machine learning with meaningful user experiences.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Hussein Ghandour &copy2026</p>
+
+        <div>
+            <div class="social-icons">
+            <a href="https://www.linkedin.com/in/hussein-ghandour-7137b9341/"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/HusseinGhandour-lb"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

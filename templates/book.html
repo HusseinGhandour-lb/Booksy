@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booksy Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="static/style.css">
+</head>
+
+<body>
+    <header>
+        <h2>Booksy</h2>
+        <div>
+            <a href="{{url_for('index')}}">Home</a>
+            <a href="{{ url_for('bot') }}">Chatbot</a>
+            <a href="{{url_for('book')}}">Books</a>
+        </div>
+    </header>
+
+    <section class="books_sec">
+        <div class="buttons">
+            <button onclick="filterBooks('All')">All</button>
+            <button onclick="filterBooks('Fiction')">Fiction</button>
+            <button onclick="filterBooks('Science')">Science</button>
+            <button onclick="filterBooks('History')">History</button>
+        </div>
+
+        <div id="bookList"></div>
+
+        <script src="static/book.js"></script>
+    </section>
+</body>
+
+</html>
