@@ -155,14 +155,11 @@ Add screenshots of the application inside the `screenshots/` folder.
 Example:
 
 ```md
-![Homepage]
-<img width="1918" height="971" alt="Image" src="https://github.com/user-attachments/assets/df1347b4-37ed-4dcb-83e0-728409e6cfeb" /><br>
-<img width="1917" height="573" alt="Image" src="https://github.com/user-attachments/assets/e34216ba-0e37-41ee-8f98-4fc52c8ccbf7" /><br>
-![Books]
-<img width="1918" height="971" alt="Image" src="https://github.com/user-attachments/assets/7d74c1d7-99b4-43ea-b1cd-55778104a7dc" /><br>
-![Recommendations]
-<img width="1918" height="971" alt="Image" src="https://github.com/user-attachments/assets/567597d7-b5c8-4ff1-a71d-b34933da0a0f" /><br>
-<img width="1918" height="972" alt="Image" src="https://github.com/user-attachments/assets/37c14bb5-c0c1-4c17-b8c2-ab46d1525906" /><br>
+![Homepage](screenshots/home1.png)
+![Homepage](screenshots/home2.png)
+![Recommendations](screenshots/recommendation1.png)
+![Recommendations](screenshots/recommendation2.png)
+![Books](screenshots/books.png)
 ```
 
 This project is licensed under the MIT License.
