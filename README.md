@@ -154,12 +154,8 @@ Add screenshots of the application inside the `screenshots/` folder.
 
 Example:
 
-```md
 ![Homepage](screenshots/home1.png)
 ![Homepage](screenshots/home2.png)
 ![Recommendations](screenshots/recommendation1.png)
 ![Recommendations](screenshots/recommendation2.png)
 ![Books](screenshots/books.png)
-```
-
-This project is licensed under the MIT License.
